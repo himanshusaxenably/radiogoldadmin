@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_4s",
+  "info": {
+    "singularName": "page-4",
+    "pluralName": "page-4s",
+    "displayName": "page-4"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "install_editor": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "bottom_intsall_editior": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    }
+  }
+}

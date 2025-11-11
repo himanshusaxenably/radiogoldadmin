@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_3s",
+  "info": {
+    "singularName": "page-3",
+    "pluralName": "page-3s",
+    "displayName": "page-3"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "main_title": {
+      "type": "text"
+    },
+    "main_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "editor_main": {
+      "type": "blocks"
+    }
+  }
+}

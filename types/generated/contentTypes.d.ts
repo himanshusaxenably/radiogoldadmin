@@ -509,6 +509,141 @@ export interface ApiHomapageHomapage extends Struct.SingleTypeSchema {
   };
 }
 
+export interface ApiPage1Page1 extends Struct.SingleTypeSchema {
+  collectionName: 'page_1s';
+  info: {
+    displayName: 'page-1';
+    pluralName: 'page-1s';
+    singularName: 'page-1';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    bottom_editor: Schema.Attribute.Blocks;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::page-1.page-1'
+    > &
+      Schema.Attribute.Private;
+    main_editior_top: Schema.Attribute.Blocks;
+    main_image: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    main_title: Schema.Attribute.Text;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiPage2Page2 extends Struct.SingleTypeSchema {
+  collectionName: 'page_2s';
+  info: {
+    displayName: 'page-2';
+    pluralName: 'page-2s';
+    singularName: 'page-2';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    botto_editor: Schema.Attribute.Blocks;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::page-2.page-2'
+    > &
+      Schema.Attribute.Private;
+    main_eiditor: Schema.Attribute.Blocks;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiPage3Page3 extends Struct.SingleTypeSchema {
+  collectionName: 'page_3s';
+  info: {
+    displayName: 'page-3';
+    pluralName: 'page-3s';
+    singularName: 'page-3';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    editor_main: Schema.Attribute.Blocks;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::page-3.page-3'
+    > &
+      Schema.Attribute.Private;
+    main_image: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    main_title: Schema.Attribute.Text;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiPage4Page4 extends Struct.SingleTypeSchema {
+  collectionName: 'page_4s';
+  info: {
+    displayName: 'page-4';
+    pluralName: 'page-4s';
+    singularName: 'page-4';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    bottom_intsall_editior: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    install_editor: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::page-4.page-4'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface PluginContentReleasesRelease
   extends Struct.CollectionTypeSchema {
   collectionName: 'strapi_releases';
@@ -1021,6 +1156,10 @@ declare module '@strapi/strapi' {
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
       'api::homapage.homapage': ApiHomapageHomapage;
+      'api::page-1.page-1': ApiPage1Page1;
+      'api::page-2.page-2': ApiPage2Page2;
+      'api::page-3.page-3': ApiPage3Page3;
+      'api::page-4.page-4': ApiPage4Page4;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;

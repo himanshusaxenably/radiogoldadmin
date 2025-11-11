@@ -1,0 +1,21 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_2s",
+  "info": {
+    "singularName": "page-2",
+    "pluralName": "page-2s",
+    "displayName": "page-2"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "main_eiditor": {
+      "type": "blocks"
+    },
+    "botto_editor": {
+      "type": "blocks"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "singleType",
+  "collectionName": "homapages",
+  "info": {
+    "singularName": "homapage",
+    "pluralName": "homapages",
+    "displayName": "homapage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner_title": {
+      "type": "text"
+    },
+    "banner_paragraph": {
+      "type": "text"
+    },
+    "banner_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "about_heading": {
+      "type": "text"
+    },
+    "about_editior": {
+      "type": "blocks"
+    },
+    "about_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "about_bottom_para": {
+      "type": "text"
+    },
+    "last_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "last_heading": {
+      "type": "text"
+    }
+  }
+}
